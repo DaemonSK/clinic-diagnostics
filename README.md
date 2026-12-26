@@ -4,9 +4,9 @@ Temporary Windows compatibility tools for one specific invoice application. Down
 
 ## Run a test
 
-Place [ClinicDiagnostics.exe](https://github.com/DaemonSK/clinic-diagnostics/releases/latest/download/ClinicDiagnostics.exe) alongside the installed invoice EXE, keep the original filenames and open the tester. Select **Run full test**. Leave the sample window alone until it closes. Use **Cancel** or Esc to stop.
+Place [ClinicDiagnostics.exe](https://github.com/DaemonSK/clinic-diagnostics/releases/latest/download/ClinicDiagnostics.exe) alongside the installed invoice EXE, keep the original filenames and open the tester. Select **Run full test**. Leave the tester open for a few minutes. The sample window runs separately so typing does not change it. Use **Cancel** or Esc to stop.
 
-The tool verifies the local program, copies it to a fresh folder and enters fictional data. It checks PDF, Word, print preview, Excel, backup, a restored database, a protected dummy credential and a restart. No physical print job is sent. A same-version restart exercises the update startup checks on supported releases. A newer verified candidate can be tested using a separate local copy. The production program is never replaced by these tools.
+The tool recognizes invoice previews 8, 9 and 10. It verifies the local program, copies it to a fresh folder and enters fictional data on a temporary Windows desktop. If a test is interrupted, the next run removes the unfinished sample before starting. It checks PDF, Word, print preview, Excel, backup, a restored database, a protected dummy credential and a restart. No physical print job is sent. A same-version restart exercises the update startup checks on supported releases. A newer verified candidate can be tested using a separate local copy. The production program is never replaced by these tools.
 
 The tester uses .NET Framework 4.7.2 or newer. The invoice application itself requires 64-bit Windows. [ClinicReceiver.exe](https://github.com/DaemonSK/clinic-diagnostics/releases/latest/download/ClinicReceiver.exe) is for the support PC only.
 
